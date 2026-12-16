@@ -6,6 +6,8 @@ Quill Billing quotes a customer in the web app, imports the same order from a sp
 
 **Time box:** 90–150 minutes. Python 3.9+ with standard library only. From the repository root, run `python3 -m unittest discover -s tests -v`. The starter suite passes. Read [the contracts](CONTRACTS.md) and [the submission form](SUBMISSION.md) before choosing a design.
 
+On Windows, run `py` or `python` wherever this README says `python3`. Typing `python3` there opens the Microsoft Store prompt instead.
+
 ## How to take this assessment
 
 The assessments are always open, free to enter and self-paced. There is no cap on participants. Choose any one, two or all three tracks on the Rubber Duck program website. You can start with this repository and work on your own schedule. The time estimate is a guide to the work involved. Each submission is assessed against its own edition and starting revision.
